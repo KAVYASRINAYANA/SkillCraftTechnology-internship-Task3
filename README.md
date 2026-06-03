@@ -1,5 +1,4 @@
 # SkillCraftTechnology-internship-Task3
-# SkillCraft Technology - Data Analytics Internship
 ## Task 3: HR Analytics Dashboard (Employee Attrition Analysis)
 
 ### Project Overview
